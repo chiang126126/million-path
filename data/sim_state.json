@@ -3,7 +3,7 @@
   "BTCUSDT": {
    "equity": 901.9166278131461,
    "peak": 1000.0,
-   "last_t": 1795957200000,
+   "last_t": 1795960800000,
    "day": "2026-11-29",
    "day_start": 901.9166278131461,
    "entries_today": 0,
@@ -11,10 +11,10 @@
    "cooldown_until": 1791885600000,
    "halted": false,
    "signal": {
-    "at": "2026-11-29T14:00:00Z",
+    "at": "2026-11-29T15:00:00Z",
     "text": "🚫 离场后6h再进场冷却中(防报复性进场)",
     "regime": "trend_down",
-    "dev": -13.09
+    "dev": -12.72
    },
    "last_exit_t": 1795946400000,
    "pos": null
@@ -22,7 +22,7 @@
   "ETHUSDT": {
    "equity": 962.0111337268727,
    "peak": 1000.0,
-   "last_t": 1795957200000,
+   "last_t": 1795960800000,
    "day": "2026-11-29",
    "day_start": 962.0111337268727,
    "entries_today": 0,
@@ -30,16 +30,16 @@
    "cooldown_until": 1791705600000,
    "halted": false,
    "signal": {
-    "at": "2026-11-29T14:00:00Z",
+    "at": "2026-11-29T15:00:00Z",
     "text": "⏳ 趋势↓待反抽：等价格反抽30h线受阻(不追第一波)",
     "regime": "trend_down",
-    "dev": -15.42
+    "dev": -15.23
    },
    "last_exit_t": 1795060800000,
    "pos": null
   }
  },
  "started_at": "2026-08-19T18:07:18Z",
- "updated_at": "2026-11-29T14:07:25Z",
+ "updated_at": "2026-11-29T15:07:20Z",
  "guardian_at": "2026-11-19T15:45:02Z"
 }
