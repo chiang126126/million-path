@@ -3,18 +3,18 @@
   "BTCUSDT": {
    "equity": 901.9166278131461,
    "peak": 1000.0,
-   "last_t": 1795975200000,
-   "day": "2026-11-29",
+   "last_t": 1796126400000,
+   "day": "2026-12-01",
    "day_start": 901.9166278131461,
    "entries_today": 0,
    "consec_stops": 0,
    "cooldown_until": 1791885600000,
    "halted": false,
    "signal": {
-    "at": "2026-11-29T19:00:00Z",
+    "at": "2026-12-01T13:00:00Z",
     "text": "⏳ 趋势↓待反抽：等价格反抽30h线受阻(不追第一波)",
     "regime": "trend_down",
-    "dev": -11.69
+    "dev": -9.3
    },
    "last_exit_t": 1795946400000,
    "pos": null
@@ -22,24 +22,24 @@
   "ETHUSDT": {
    "equity": 962.0111337268727,
    "peak": 1000.0,
-   "last_t": 1795975200000,
-   "day": "2026-11-29",
+   "last_t": 1796126400000,
+   "day": "2026-12-01",
    "day_start": 962.0111337268727,
    "entries_today": 0,
    "consec_stops": 1,
    "cooldown_until": 1791705600000,
    "halted": false,
    "signal": {
-    "at": "2026-11-29T19:00:00Z",
+    "at": "2026-12-01T13:00:00Z",
     "text": "⏳ 趋势↓待反抽：等价格反抽30h线受阻(不追第一波)",
     "regime": "trend_down",
-    "dev": -14.5
+    "dev": -10.41
    },
    "last_exit_t": 1795060800000,
    "pos": null
   }
  },
  "started_at": "2026-08-19T18:07:18Z",
- "updated_at": "2026-11-29T19:07:19Z",
+ "updated_at": "2026-12-01T13:07:22Z",
  "guardian_at": "2026-11-19T15:45:02Z"
 }
