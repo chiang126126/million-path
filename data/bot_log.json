@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-01T18:07:01Z",
+  "ts": "2026-12-01T19:07:01Z",
   "mode": "testnet",
   "equity": 399.97,
   "day_pnl_pct": 0.0,
@@ -42,18 +42,18 @@
   "news_lines": 3,
   "global_risk": "risk-on",
   "xm": {
-    "nq": 27487.75,
-    "nq_chg": 1.43,
-    "tnx": 5.05,
-    "tnx_chg": 2.62,
-    "dxy": 104.705,
+    "nq": 27502.0,
+    "nq_chg": 1.48,
+    "tnx": 5.06,
+    "tnx_chg": 2.7,
+    "dxy": 104.702,
     "dxy_chg": 0.3,
-    "mstr_chg": 4.42,
-    "nvda_chg": 4.1,
-    "coin_chg": 3.34,
-    "btc_chg": 3.005,
-    "ethbtc_chg": -0.536,
-    "solbtc_chg": 0.224
+    "mstr_chg": 5.27,
+    "nvda_chg": 3.88,
+    "coin_chg": 3.98,
+    "btc_chg": 4.176,
+    "ethbtc_chg": -0.287,
+    "solbtc_chg": 0.738
   },
   "phase": "美股盘中·只做确认不追第一波，警惕开盘噪音与插针"
 }
