@@ -24,17 +24,17 @@
     "qty": 0.02814628729508772,
     "notional": 1691.09,
     "risk": 13.53,
-    "stop": 60562.96,
+    "stop": 60022.22,
     "target": 59024.85,
     "stop_pct": 0.008,
     "rr": 2.2,
     "max_hold": 48,
-    "stop_kind": "STOP",
+    "stop_kind": "STOP_BE",
     "tag": "趋势·反抽30h线空",
     "opened_t": 1796202000000,
     "opened_at": "2026-12-02T09:00:00Z",
     "fee_in": 0.8455,
-    "mfe_price": 59648.42
+    "mfe_price": 59595.24
    }
   },
   "ETHUSDT": {
@@ -77,5 +77,5 @@
  },
  "started_at": "2026-08-19T18:07:18Z",
  "updated_at": "2026-12-02T10:07:20Z",
- "guardian_at": "2026-11-19T15:45:02Z"
+ "guardian_at": "2026-12-02T10:24:03Z"
 }
