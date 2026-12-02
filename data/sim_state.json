@@ -38,44 +38,25 @@
    }
   },
   "ETHUSDT": {
-   "equity": 961.1092487268727,
+   "equity": 960.0247215012483,
    "peak": 1000.0,
    "last_t": 1796205600000,
    "day": "2026-12-02",
    "day_start": 962.0111337268727,
    "entries_today": 1,
-   "consec_stops": 1,
+   "consec_stops": 0,
    "cooldown_until": 1791705600000,
    "halted": false,
    "signal": {
-    "at": "2026-12-02T11:00:00Z",
-    "text": "持仓管理中：SHORT @1679.76，止损 1678.08(STOP_BE)",
-    "regime": "trend_down",
-    "dev": -12.14
+    "at": "2026-12-02T11:48:03Z",
+    "text": "🛡 守护层分钟级离场: STOP_BE @1679.93",
+    "regime": "trend_down"
    },
-   "last_exit_t": 1795060800000,
-   "pos": {
-    "symbol": "ETHUSDT",
-    "side": "SHORT",
-    "entry": 1679.76,
-    "qty": 1.0738265441121866,
-    "notional": 1803.77,
-    "risk": 14.43,
-    "stop": 1678.08,
-    "target": 1650.2,
-    "stop_pct": 0.008,
-    "rr": 2.2,
-    "max_hold": 48,
-    "stop_kind": "STOP_BE",
-    "tag": "趋势·反抽30h线空",
-    "opened_t": 1796202000000,
-    "opened_at": "2026-12-02T09:00:00Z",
-    "fee_in": 0.9019,
-    "mfe_price": 1663.46
-   }
+   "last_exit_t": 1796208483825,
+   "pos": null
   }
  },
  "started_at": "2026-08-19T18:07:18Z",
  "updated_at": "2026-12-02T11:07:33Z",
- "guardian_at": "2026-12-02T10:24:03Z"
+ "guardian_at": "2026-12-02T11:48:03Z"
 }

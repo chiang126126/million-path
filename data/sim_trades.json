@@ -329,5 +329,25 @@
   "opened_at": "2026-11-28T18:00:00Z",
   "closed_at": "2026-11-29T11:00:00Z",
   "equity_after": 901.92
+ },
+ {
+  "symbol": "ETHUSDT",
+  "side": "SHORT",
+  "tag": "趋势·反抽30h线空",
+  "entry": 1679.76,
+  "exit": 1679.93,
+  "qty": 1.073827,
+  "notional": 1803.77,
+  "risk": 14.43,
+  "pnl": -1.9864,
+  "r": -0.14,
+  "fee_total": 1.8039,
+  "mfe_pct": 0.97,
+  "exit_reason": "STOP_BE",
+  "hold_hours": 2.8,
+  "opened_at": "2026-12-02T09:00:00Z",
+  "closed_at": "2026-12-02T11:48:03Z",
+  "equity_after": 960.02,
+  "via": "guardian"
  }
 ]
