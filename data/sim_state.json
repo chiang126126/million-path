@@ -3,7 +3,7 @@
   "BTCUSDT": {
    "equity": 901.0689387697115,
    "peak": 1000.0,
-   "last_t": 1796209200000,
+   "last_t": 1796212800000,
    "day": "2026-12-02",
    "day_start": 901.9166278131461,
    "entries_today": 1,
@@ -11,7 +11,7 @@
    "cooldown_until": 1791885600000,
    "halted": false,
    "signal": {
-    "at": "2026-12-02T12:00:00Z",
+    "at": "2026-12-02T13:00:00Z",
     "text": "🚫 今日已进场1次——频率上限",
     "regime": "trend_down",
     "dev": -10.23
@@ -22,7 +22,7 @@
   "ETHUSDT": {
    "equity": 960.0247215012483,
    "peak": 1000.0,
-   "last_t": 1796209200000,
+   "last_t": 1796212800000,
    "day": "2026-12-02",
    "day_start": 962.0111337268727,
    "entries_today": 1,
@@ -30,16 +30,16 @@
    "cooldown_until": 1791705600000,
    "halted": false,
    "signal": {
-    "at": "2026-12-02T12:00:00Z",
+    "at": "2026-12-02T13:00:00Z",
     "text": "🚫 今日已进场1次——频率上限",
     "regime": "trend_down",
-    "dev": -11.3
+    "dev": -11.17
    },
    "last_exit_t": 1796208483825,
    "pos": null
   }
  },
  "started_at": "2026-08-19T18:07:18Z",
- "updated_at": "2026-12-02T12:07:25Z",
+ "updated_at": "2026-12-02T13:07:27Z",
  "guardian_at": "2026-12-02T11:51:02Z"
 }
