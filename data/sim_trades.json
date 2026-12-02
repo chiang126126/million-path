@@ -349,5 +349,25 @@
   "closed_at": "2026-12-02T11:48:03Z",
   "equity_after": 960.02,
   "via": "guardian"
+ },
+ {
+  "symbol": "BTCUSDT",
+  "side": "SHORT",
+  "tag": "趋势·反抽30h线空",
+  "entry": 60082.3,
+  "exit": 60052.35,
+  "qty": 0.028146,
+  "notional": 1691.09,
+  "risk": 13.53,
+  "pnl": -0.8476,
+  "r": -0.06,
+  "fee_total": 1.6906,
+  "mfe_pct": 0.83,
+  "exit_reason": "STOP_BE",
+  "hold_hours": 2.9,
+  "opened_at": "2026-12-02T09:00:00Z",
+  "closed_at": "2026-12-02T11:51:02Z",
+  "equity_after": 901.07,
+  "via": "guardian"
  }
 ]
