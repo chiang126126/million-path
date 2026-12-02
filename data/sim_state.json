@@ -3,7 +3,7 @@
   "BTCUSDT": {
    "equity": 901.0710828131461,
    "peak": 1000.0,
-   "last_t": 1796202000000,
+   "last_t": 1796205600000,
    "day": "2026-12-02",
    "day_start": 901.9166278131461,
    "entries_today": 1,
@@ -11,10 +11,10 @@
    "cooldown_until": 1791885600000,
    "halted": false,
    "signal": {
-    "at": "2026-12-02T10:00:00Z",
-    "text": "持仓管理中：SHORT @60082.30，止损 60562.96(STOP)",
+    "at": "2026-12-02T11:00:00Z",
+    "text": "持仓管理中：SHORT @60082.30，止损 60022.22(STOP_BE)",
     "regime": "trend_down",
-    "dev": -10.7
+    "dev": -10.81
    },
    "last_exit_t": 1795946400000,
    "pos": {
@@ -34,13 +34,13 @@
     "opened_t": 1796202000000,
     "opened_at": "2026-12-02T09:00:00Z",
     "fee_in": 0.8455,
-    "mfe_price": 59595.24
+    "mfe_price": 59585.53
    }
   },
   "ETHUSDT": {
    "equity": 961.1092487268727,
    "peak": 1000.0,
-   "last_t": 1796202000000,
+   "last_t": 1796205600000,
    "day": "2026-12-02",
    "day_start": 962.0111337268727,
    "entries_today": 1,
@@ -48,10 +48,10 @@
    "cooldown_until": 1791705600000,
    "halted": false,
    "signal": {
-    "at": "2026-12-02T10:00:00Z",
+    "at": "2026-12-02T11:00:00Z",
     "text": "持仓管理中：SHORT @1679.76，止损 1678.08(STOP_BE)",
     "regime": "trend_down",
-    "dev": -12.01
+    "dev": -12.14
    },
    "last_exit_t": 1795060800000,
    "pos": {
@@ -71,11 +71,11 @@
     "opened_t": 1796202000000,
     "opened_at": "2026-12-02T09:00:00Z",
     "fee_in": 0.9019,
-    "mfe_price": 1665.33
+    "mfe_price": 1663.46
    }
   }
  },
  "started_at": "2026-08-19T18:07:18Z",
- "updated_at": "2026-12-02T10:07:20Z",
+ "updated_at": "2026-12-02T11:07:33Z",
  "guardian_at": "2026-12-02T10:24:03Z"
 }

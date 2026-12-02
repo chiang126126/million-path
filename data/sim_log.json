@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-02T10:24:03Z",
+ "updated_at": "2026-12-02T11:07:33Z",
  "books": {
   "BTCUSDT": {
    "equity": 901.07,
    "signal": {
-    "at": "2026-12-02T10:00:00Z",
-    "text": "持仓管理中：SHORT @60082.30，止损 60562.96(STOP)",
+    "at": "2026-12-02T11:00:00Z",
+    "text": "持仓管理中：SHORT @60082.30，止损 60022.22(STOP_BE)",
     "regime": "trend_down",
-    "dev": -10.7
+    "dev": -10.81
    },
    "stats": {
     "n": 9,
@@ -54,10 +54,10 @@
   "ETHUSDT": {
    "equity": 961.11,
    "signal": {
-    "at": "2026-12-02T10:00:00Z",
+    "at": "2026-12-02T11:00:00Z",
     "text": "持仓管理中：SHORT @1679.76，止损 1678.08(STOP_BE)",
     "regime": "trend_down",
-    "dev": -12.01
+    "dev": -12.14
    },
    "stats": {
     "n": 8,
