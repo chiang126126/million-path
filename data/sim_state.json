@@ -1,45 +1,81 @@
 {
  "books": {
   "BTCUSDT": {
-   "equity": 901.9166278131461,
+   "equity": 901.0710828131461,
    "peak": 1000.0,
-   "last_t": 1796155200000,
-   "day": "2026-12-01",
+   "last_t": 1796202000000,
+   "day": "2026-12-02",
    "day_start": 901.9166278131461,
-   "entries_today": 0,
+   "entries_today": 1,
    "consec_stops": 0,
    "cooldown_until": 1791885600000,
    "halted": false,
    "signal": {
-    "at": "2026-12-01T21:00:00Z",
-    "text": "⏳ 趋势↓待反抽：等价格反抽30h线受阻(不追第一波)",
+    "at": "2026-12-02T10:00:00Z",
+    "text": "持仓管理中：SHORT @60082.30，止损 60562.96(STOP)",
     "regime": "trend_down",
-    "dev": -10.37
+    "dev": -10.7
    },
    "last_exit_t": 1795946400000,
-   "pos": null
+   "pos": {
+    "symbol": "BTCUSDT",
+    "side": "SHORT",
+    "entry": 60082.3,
+    "qty": 0.02814628729508772,
+    "notional": 1691.09,
+    "risk": 13.53,
+    "stop": 60562.96,
+    "target": 59024.85,
+    "stop_pct": 0.008,
+    "rr": 2.2,
+    "max_hold": 48,
+    "stop_kind": "STOP",
+    "tag": "趋势·反抽30h线空",
+    "opened_t": 1796202000000,
+    "opened_at": "2026-12-02T09:00:00Z",
+    "fee_in": 0.8455,
+    "mfe_price": 59648.42
+   }
   },
   "ETHUSDT": {
-   "equity": 962.0111337268727,
+   "equity": 961.1092487268727,
    "peak": 1000.0,
-   "last_t": 1796155200000,
-   "day": "2026-12-01",
+   "last_t": 1796202000000,
+   "day": "2026-12-02",
    "day_start": 962.0111337268727,
-   "entries_today": 0,
+   "entries_today": 1,
    "consec_stops": 1,
    "cooldown_until": 1791705600000,
    "halted": false,
    "signal": {
-    "at": "2026-12-01T21:00:00Z",
-    "text": "⏳ 趋势↓待反抽：等价格反抽30h线受阻(不追第一波)",
+    "at": "2026-12-02T10:00:00Z",
+    "text": "持仓管理中：SHORT @1679.76，止损 1678.08(STOP_BE)",
     "regime": "trend_down",
     "dev": -12.01
    },
    "last_exit_t": 1795060800000,
-   "pos": null
+   "pos": {
+    "symbol": "ETHUSDT",
+    "side": "SHORT",
+    "entry": 1679.76,
+    "qty": 1.0738265441121866,
+    "notional": 1803.77,
+    "risk": 14.43,
+    "stop": 1678.08,
+    "target": 1650.2,
+    "stop_pct": 0.008,
+    "rr": 2.2,
+    "max_hold": 48,
+    "stop_kind": "STOP_BE",
+    "tag": "趋势·反抽30h线空",
+    "opened_t": 1796202000000,
+    "opened_at": "2026-12-02T09:00:00Z",
+    "fee_in": 0.9019,
+    "mfe_price": 1665.33
+   }
   }
  },
  "started_at": "2026-08-19T18:07:18Z",
- "updated_at": "2026-12-01T21:07:21Z",
+ "updated_at": "2026-12-02T10:07:20Z",
  "guardian_at": "2026-11-19T15:45:02Z"
 }
