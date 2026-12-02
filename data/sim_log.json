@@ -1,12 +1,13 @@
 {
- "updated_at": "2026-12-02T11:51:02Z",
+ "updated_at": "2026-12-02T12:07:25Z",
  "books": {
   "BTCUSDT": {
    "equity": 901.07,
    "signal": {
-    "at": "2026-12-02T11:51:02Z",
-    "text": "🛡 守护层分钟级离场: STOP_BE @60052.35",
-    "regime": "trend_down"
+    "at": "2026-12-02T12:00:00Z",
+    "text": "🚫 今日已进场1次——频率上限",
+    "regime": "trend_down",
+    "dev": -10.23
    },
    "stats": {
     "n": 10,
@@ -53,9 +54,10 @@
   "ETHUSDT": {
    "equity": 960.02,
    "signal": {
-    "at": "2026-12-02T11:48:03Z",
-    "text": "🛡 守护层分钟级离场: STOP_BE @1679.93",
-    "regime": "trend_down"
+    "at": "2026-12-02T12:00:00Z",
+    "text": "🚫 今日已进场1次——频率上限",
+    "regime": "trend_down",
+    "dev": -11.3
    },
    "stats": {
     "n": 9,
