@@ -1,10 +1,16 @@
 {
-  "ts": "2026-12-03T14:07:00Z",
+  "ts": "2026-12-03T15:07:00Z",
   "mode": "testnet",
   "equity": 399.97,
   "day_pnl_pct": 0.0,
   "total_dd_pct": 1.51,
   "items": [
+    {
+      "symbol": "ETHUSDT",
+      "action": "CLOSE STOP_BE",
+      "price": 1563.51,
+      "pnl": 0.0
+    },
     {
       "symbol": "BTCUSDT",
       "source": "rule",
@@ -20,41 +26,24 @@
       "max_hold_hours": null,
       "risk_flags": [],
       "action": "skip"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "source": "rule",
-      "bias": "SHORT",
-      "confidence": 0.58,
-      "vetted": true,
-      "reason": "通过风控",
-      "rationale": "规则引擎兜底",
-      "market_state": null,
-      "entry_low": null,
-      "entry_high": null,
-      "invalidation": null,
-      "max_hold_hours": null,
-      "risk_flags": [],
-      "action": "OPEN SHORT",
-      "price": 1565.08
     }
   ],
-  "testnet_usdt": 4301.95,
+  "testnet_usdt": 4165.95,
   "news_lines": 3,
   "global_risk": "risk-off",
   "xm": {
-    "nq": 27264.75,
-    "nq_chg": -0.55,
-    "tnx": 5.04,
-    "tnx_chg": -0.79,
-    "dxy": 105.024,
-    "dxy_chg": 0.18,
-    "mstr_chg": 5.56,
-    "nvda_chg": -0.54,
-    "coin_chg": 4.03,
-    "btc_chg": -10.751,
-    "ethbtc_chg": 5.029,
-    "solbtc_chg": 2.729
+    "nq": 27506.5,
+    "nq_chg": 0.33,
+    "tnx": 5.06,
+    "tnx_chg": -0.28,
+    "dxy": 105.049,
+    "dxy_chg": 0.2,
+    "mstr_chg": -16.52,
+    "nvda_chg": -4.96,
+    "coin_chg": -10.33,
+    "btc_chg": -11.512,
+    "ethbtc_chg": 6.426,
+    "solbtc_chg": 3.577
   },
-  "phase": "美股盘前·观察期指/美债/美元/MSTR盘前，按三套情景准备预案"
+  "phase": "美股盘中·只做确认不追第一波，警惕开盘噪音与插针"
 }
