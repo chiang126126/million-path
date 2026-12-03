@@ -5,7 +5,43 @@
   "day": "2026-12-03",
   "day_start_equity": 399.97376852400004,
   "peak_equity": 406.1230685240001,
-  "positions": [],
-  "updated_at": "2026-12-03T19:07:16Z",
+  "positions": [
+    {
+      "symbol": "ETHUSDT",
+      "side": "SHORT",
+      "entry": 1567.05,
+      "stop": 1614.53,
+      "target": 1481.65,
+      "qty": 0.084,
+      "notional": 132.0,
+      "risk_usdt": 4.0,
+      "fee_in": 0.066,
+      "confidence": 0.56,
+      "opened_at": "2026-12-03T20:07:19Z",
+      "opened_kline_t": 1796328000000,
+      "stop_kind": "INIT",
+      "snapshot": {
+        "dev_pct": -2.78,
+        "rsi14": 43.9,
+        "atr_pct": 2.02,
+        "funding_pct": 0.0094,
+        "fng": 13,
+        "fng_label": "Extreme Fear",
+        "regime": "risk-off",
+        "daily_dev_pct": -15.39,
+        "source": "rule",
+        "confidence": 0.56,
+        "global_risk": "risk-off",
+        "nq_chg": 0.65,
+        "dxy_chg": 0.15,
+        "mstr_chg": -18.53,
+        "ethbtc_chg": 9.05,
+        "solbtc_chg": 6.48,
+        "oi_chg_pct": 3.4,
+        "market_state": null
+      }
+    }
+  ],
+  "updated_at": "2026-12-03T20:07:19Z",
   "guardian_at": "2026-12-03T17:00:03Z"
 }
