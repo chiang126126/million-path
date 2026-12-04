@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-03T20:07:01Z",
+  "ts": "2026-12-04T14:07:01Z",
   "mode": "testnet",
-  "equity": 399.97,
-  "day_pnl_pct": -0.0,
-  "total_dd_pct": 1.51,
+  "equity": 395.38,
+  "day_pnl_pct": 0.0,
+  "total_dd_pct": 2.65,
   "items": [
     {
       "symbol": "BTCUSDT",
@@ -24,10 +24,10 @@
     {
       "symbol": "ETHUSDT",
       "source": "rule",
-      "bias": "SHORT",
-      "confidence": 0.56,
-      "vetted": true,
-      "reason": "通过风控",
+      "bias": "FLAT",
+      "confidence": 0.3,
+      "vetted": false,
+      "reason": "决策为 FLAT/观望",
       "rationale": "规则引擎兜底",
       "market_state": null,
       "entry_low": null,
@@ -35,26 +35,25 @@
       "invalidation": null,
       "max_hold_hours": null,
       "risk_flags": [],
-      "action": "OPEN SHORT",
-      "price": 1567.05
+      "action": "skip"
     }
   ],
-  "testnet_usdt": 4302.01,
+  "testnet_usdt": 4298.78,
   "news_lines": 3,
   "global_risk": "risk-off",
   "xm": {
-    "nq": 27593.75,
-    "nq_chg": 0.65,
-    "tnx": 5.06,
-    "tnx_chg": -0.24,
-    "dxy": 104.997,
-    "dxy_chg": 0.15,
-    "mstr_chg": -18.53,
-    "nvda_chg": -4.86,
-    "coin_chg": -12.21,
-    "btc_chg": -14.224,
-    "ethbtc_chg": 9.049,
-    "solbtc_chg": 6.481
+    "nq": 27281.5,
+    "nq_chg": -1.36,
+    "tnx": 5.04,
+    "tnx_chg": -0.67,
+    "dxy": 104.879,
+    "dxy_chg": -0.15,
+    "mstr_chg": -16.9,
+    "nvda_chg": -3.89,
+    "coin_chg": -11.14,
+    "btc_chg": -1.736,
+    "ethbtc_chg": 3.193,
+    "solbtc_chg": 1.26
   },
-  "phase": "美股盘中·只做确认不追第一波，警惕开盘噪音与插针"
+  "phase": "美股盘前·观察期指/美债/美元/MSTR盘前，按三套情景准备预案"
 }
