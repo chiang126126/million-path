@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-06T12:07:00Z",
+  "ts": "2026-12-06T13:07:00Z",
   "mode": "testnet",
   "equity": 395.38,
   "day_pnl_pct": 0.0,
@@ -51,9 +51,9 @@
     "mstr_chg": -23.31,
     "nvda_chg": -8.51,
     "coin_chg": -15.52,
-    "btc_chg": 4.505,
-    "ethbtc_chg": -1.886,
-    "solbtc_chg": 2.68
+    "btc_chg": 12.174,
+    "ethbtc_chg": 0.391,
+    "solbtc_chg": 1.888
   },
-  "phase": "欧洲上午·复盘隔夜/亚洲盘，形成初步假设，不急于交易"
+  "phase": "美股盘前·观察期指/美债/美元/MSTR盘前，按三套情景准备预案"
 }
