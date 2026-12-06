@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-06T19:07:01Z",
+  "ts": "2026-12-06T20:07:07Z",
   "mode": "testnet",
   "equity": 395.38,
   "day_pnl_pct": 0.0,
@@ -51,9 +51,9 @@
     "mstr_chg": -23.31,
     "nvda_chg": -8.51,
     "coin_chg": -15.52,
-    "btc_chg": 6.697,
-    "ethbtc_chg": 2.42,
-    "solbtc_chg": 3.61
+    "btc_chg": 7.461,
+    "ethbtc_chg": 2.474,
+    "solbtc_chg": 2.246
   },
   "phase": "美股盘中·只做确认不追第一波，警惕开盘噪音与插针"
 }
