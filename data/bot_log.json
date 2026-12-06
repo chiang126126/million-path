@@ -1,26 +1,10 @@
 {
-  "ts": "2026-12-05T08:07:01Z",
+  "ts": "2026-12-06T09:16:39Z",
   "mode": "testnet",
   "equity": 395.38,
   "day_pnl_pct": 0.0,
   "total_dd_pct": 2.65,
   "items": [
-    {
-      "symbol": "BTCUSDT",
-      "source": "rule",
-      "bias": "FLAT",
-      "confidence": 0.3,
-      "vetted": false,
-      "reason": "决策为 FLAT/观望",
-      "rationale": "规则引擎兜底",
-      "market_state": null,
-      "entry_low": null,
-      "entry_high": null,
-      "invalidation": null,
-      "max_hold_hours": null,
-      "risk_flags": [],
-      "action": "skip"
-    },
     {
       "symbol": "ETHUSDT",
       "source": "rule",
@@ -43,17 +27,17 @@
   "global_risk": "risk-off",
   "xm": {
     "nq": 26937.75,
-    "nq_chg": -2.6,
+    "nq_chg": 0.0,
     "tnx": 5.02,
     "tnx_chg": -1.06,
     "dxy": 104.945,
-    "dxy_chg": -0.09,
+    "dxy_chg": 0.04,
     "mstr_chg": -23.31,
     "nvda_chg": -8.51,
     "coin_chg": -15.52,
-    "btc_chg": -11.642,
-    "ethbtc_chg": 2.717,
-    "solbtc_chg": -2.915
+    "btc_chg": -1.76,
+    "ethbtc_chg": 1.504,
+    "solbtc_chg": 5.861
   },
   "phase": "欧洲上午·复盘隔夜/亚洲盘，形成初步假设，不急于交易"
 }
