@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-07T13:07:02Z",
+  "ts": "2026-12-07T14:07:01Z",
   "mode": "testnet",
   "equity": 395.38,
   "day_pnl_pct": 0.0,
@@ -42,18 +42,18 @@
   "news_lines": 3,
   "global_risk": "risk-off",
   "xm": {
-    "nq": 26690.0,
-    "nq_chg": -0.92,
-    "tnx": 5.02,
-    "tnx_chg": -1.06,
-    "dxy": 104.678,
-    "dxy_chg": -0.21,
+    "nq": 26598.75,
+    "nq_chg": -1.26,
+    "tnx": 5.01,
+    "tnx_chg": -0.28,
+    "dxy": 104.637,
+    "dxy_chg": -0.25,
     "mstr_chg": -23.31,
     "nvda_chg": -8.51,
     "coin_chg": -15.52,
-    "btc_chg": 0.652,
-    "ethbtc_chg": 1.526,
-    "solbtc_chg": -0.711
+    "btc_chg": 1.321,
+    "ethbtc_chg": 1.133,
+    "solbtc_chg": -1.224
   },
   "phase": "美股盘前·观察期指/美债/美元/MSTR盘前，按三套情景准备预案"
 }
