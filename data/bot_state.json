@@ -10,7 +10,7 @@
       "symbol": "BTCUSDT",
       "side": "SHORT",
       "entry": 47662.44,
-      "stop": 47614.78,
+      "stop": 47304.69,
       "target": 46227.8,
       "qty": 0.0049,
       "notional": 236.75,
@@ -19,7 +19,7 @@
       "confidence": 0.56,
       "opened_at": "2026-12-10T17:07:20Z",
       "opened_kline_t": 1796922000000,
-      "stop_kind": "BE",
+      "stop_kind": "TRAIL",
       "snapshot": {
         "dev_pct": -2.94,
         "rsi14": 33.2,
@@ -40,10 +40,10 @@
         "oi_chg_pct": -1.59,
         "market_state": null
       },
-      "mfe_price": 47056.61,
+      "mfe_price": 46957.52,
       "managed_t": 1796936400000
     }
   ],
   "updated_at": "2026-12-10T22:07:16Z",
-  "guardian_at": "2026-12-10T22:45:02Z"
+  "guardian_at": "2026-12-10T23:00:04Z"
 }
