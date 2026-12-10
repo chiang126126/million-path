@@ -1,17 +1,23 @@
 {
-  "ts": "2026-12-10T22:07:01Z",
+  "ts": "2026-12-10T23:07:01Z",
   "mode": "testnet",
   "equity": 395.38,
   "day_pnl_pct": 0.0,
   "total_dd_pct": 2.65,
   "items": [
     {
+      "symbol": "BTCUSDT",
+      "action": "CLOSE STOP_TRAIL",
+      "price": 47237.02,
+      "pnl": 1.85
+    },
+    {
       "symbol": "ETHUSDT",
       "source": "rule",
       "bias": "SHORT",
-      "confidence": 0.52,
+      "confidence": 0.54,
       "vetted": false,
-      "reason": "置信度 0.52 < 0.55",
+      "reason": "置信度 0.54 < 0.55",
       "rationale": "规则引擎兜底",
       "market_state": null,
       "entry_low": null,
@@ -22,22 +28,22 @@
       "action": "skip"
     }
   ],
-  "testnet_usdt": 4067.65,
+  "testnet_usdt": 4071.73,
   "news_lines": 3,
   "global_risk": "risk-off",
   "xm": {
-    "nq": 25943.5,
-    "nq_chg": -3.5,
+    "nq": 25933.75,
+    "nq_chg": -3.54,
     "tnx": 4.93,
     "tnx_chg": -0.16,
-    "dxy": 105.682,
-    "dxy_chg": 0.99,
+    "dxy": 105.672,
+    "dxy_chg": 0.98,
     "mstr_chg": -0.11,
     "nvda_chg": -3.3,
     "coin_chg": 1.95,
-    "btc_chg": -5.493,
-    "ethbtc_chg": 2.698,
-    "solbtc_chg": 0.518
+    "btc_chg": -6.527,
+    "ethbtc_chg": 2.703,
+    "solbtc_chg": -0.049
   },
   "phase": "美股盘后/亚洲时段·关注加密独立行情与夜间异动"
 }
