@@ -1,23 +1,33 @@
 {
-  "ts": "2026-12-10T23:07:01Z",
+  "ts": "2026-12-13T13:07:00Z",
   "mode": "testnet",
-  "equity": 395.38,
+  "equity": 397.23,
   "day_pnl_pct": 0.0,
-  "total_dd_pct": 2.65,
+  "total_dd_pct": 2.19,
   "items": [
     {
       "symbol": "BTCUSDT",
-      "action": "CLOSE STOP_TRAIL",
-      "price": 47237.02,
-      "pnl": 1.85
+      "source": "rule",
+      "bias": "FLAT",
+      "confidence": 0.3,
+      "vetted": false,
+      "reason": "决策为 FLAT/观望",
+      "rationale": "规则引擎兜底",
+      "market_state": null,
+      "entry_low": null,
+      "entry_high": null,
+      "invalidation": null,
+      "max_hold_hours": null,
+      "risk_flags": [],
+      "action": "skip"
     },
     {
       "symbol": "ETHUSDT",
       "source": "rule",
-      "bias": "SHORT",
-      "confidence": 0.54,
+      "bias": "FLAT",
+      "confidence": 0.3,
       "vetted": false,
-      "reason": "置信度 0.54 < 0.55",
+      "reason": "决策为 FLAT/观望",
       "rationale": "规则引擎兜底",
       "market_state": null,
       "entry_low": null,
@@ -28,22 +38,22 @@
       "action": "skip"
     }
   ],
-  "testnet_usdt": 4071.73,
+  "testnet_usdt": 4301.91,
   "news_lines": 3,
   "global_risk": "risk-off",
   "xm": {
-    "nq": 25933.75,
-    "nq_chg": -3.54,
-    "tnx": 4.93,
-    "tnx_chg": -0.16,
-    "dxy": 105.672,
-    "dxy_chg": 0.98,
-    "mstr_chg": -0.11,
-    "nvda_chg": -3.3,
-    "coin_chg": 1.95,
-    "btc_chg": -6.527,
-    "ethbtc_chg": 2.703,
-    "solbtc_chg": -0.049
+    "nq": 26322.5,
+    "nq_chg": 0.0,
+    "tnx": 4.88,
+    "tnx_chg": -0.93,
+    "dxy": 105.493,
+    "dxy_chg": -0.02,
+    "mstr_chg": -14.18,
+    "nvda_chg": -3.98,
+    "coin_chg": -9.18,
+    "btc_chg": -0.072,
+    "ethbtc_chg": 0.586,
+    "solbtc_chg": -0.775
   },
-  "phase": "美股盘后/亚洲时段·关注加密独立行情与夜间异动"
+  "phase": "美股盘前·观察期指/美债/美元/MSTR盘前，按三套情景准备预案"
 }
