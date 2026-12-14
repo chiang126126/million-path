@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-14T18:07:00Z",
+  "ts": "2026-12-14T19:07:01Z",
   "mode": "testnet",
   "equity": 397.23,
   "day_pnl_pct": 0.0,
@@ -25,9 +25,9 @@
       "symbol": "ETHUSDT",
       "source": "rule",
       "bias": "SHORT",
-      "confidence": 0.54,
+      "confidence": 0.53,
       "vetted": false,
-      "reason": "置信度 0.54 < 0.55",
+      "reason": "置信度 0.53 < 0.55",
       "rationale": "规则引擎兜底",
       "market_state": null,
       "entry_low": null,
@@ -42,18 +42,18 @@
   "news_lines": 3,
   "global_risk": "risk-off",
   "xm": {
-    "nq": 26414.5,
-    "nq_chg": -0.69,
-    "tnx": 4.85,
-    "tnx_chg": -0.61,
-    "dxy": 105.912,
+    "nq": 26515.0,
+    "nq_chg": -0.32,
+    "tnx": 4.86,
+    "tnx_chg": -0.57,
+    "dxy": 105.907,
     "dxy_chg": 0.38,
-    "mstr_chg": -7.35,
-    "nvda_chg": -0.38,
-    "coin_chg": -5.52,
-    "btc_chg": -2.881,
-    "ethbtc_chg": 0.26,
-    "solbtc_chg": 1.011
+    "mstr_chg": -6.59,
+    "nvda_chg": 0.27,
+    "coin_chg": -4.71,
+    "btc_chg": -2.657,
+    "ethbtc_chg": 0.552,
+    "solbtc_chg": 1.294
   },
   "phase": "美股盘中·只做确认不追第一波，警惕开盘噪音与插针"
 }
