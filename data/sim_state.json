@@ -1,45 +1,45 @@
 {
  "books": {
   "BTCUSDT": {
-   "equity": 901.0689387697115,
+   "equity": 871.9935852886902,
    "peak": 1000.0,
-   "last_t": 1797361200000,
-   "day": "2026-12-15",
-   "day_start": 901.0689387697115,
+   "last_t": 1797840000000,
+   "day": "2026-12-21",
+   "day_start": 871.9935852886902,
    "entries_today": 0,
    "consec_stops": 0,
-   "cooldown_until": 1791885600000,
+   "cooldown_until": 1797652800000,
    "halted": false,
    "signal": {
-    "at": "2026-12-15T20:00:00Z",
+    "at": "2026-12-21T09:00:00Z",
     "text": "⏳ 趋势↓待反抽：等价格反抽30h线受阻(不追第一波)",
     "regime": "trend_down",
-    "dev": -18.22
+    "dev": -12.97
    },
-   "last_exit_t": 1796208662149,
+   "last_exit_t": 1797606000000,
    "pos": null
   },
   "ETHUSDT": {
-   "equity": 960.0247215012483,
+   "equity": 944.5110570217524,
    "peak": 1000.0,
-   "last_t": 1797361200000,
-   "day": "2026-12-15",
-   "day_start": 960.0247215012483,
+   "last_t": 1797840000000,
+   "day": "2026-12-21",
+   "day_start": 944.5110570217524,
    "entries_today": 0,
-   "consec_stops": 0,
+   "consec_stops": 1,
    "cooldown_until": 1791705600000,
    "halted": false,
    "signal": {
-    "at": "2026-12-15T20:00:00Z",
+    "at": "2026-12-21T09:00:00Z",
     "text": "⏳ 趋势↓待反抽：等价格反抽30h线受阻(不追第一波)",
     "regime": "trend_down",
-    "dev": -12.26
+    "dev": -3.47
    },
-   "last_exit_t": 1796208483825,
+   "last_exit_t": 1797469200000,
    "pos": null
   }
  },
  "started_at": "2026-08-19T18:07:18Z",
- "updated_at": "2026-12-15T20:07:21Z",
+ "updated_at": "2026-12-21T09:07:22Z",
  "guardian_at": "2026-12-02T11:51:02Z"
 }
