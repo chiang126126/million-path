@@ -1,16 +1,10 @@
 {
-  "ts": "2026-12-22T09:12:23Z",
+  "ts": "2026-12-22T10:07:01Z",
   "mode": "testnet",
   "equity": 397.23,
-  "day_pnl_pct": 0.0,
+  "day_pnl_pct": -0.0,
   "total_dd_pct": 2.19,
   "items": [
-    {
-      "symbol": "ETHUSDT",
-      "action": "CLOSE STOP_BE",
-      "price": 1495.39,
-      "pnl": -0.0
-    },
     {
       "symbol": "BTCUSDT",
       "source": "rule",
@@ -26,24 +20,40 @@
       "max_hold_hours": null,
       "risk_flags": [],
       "action": "skip"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "source": "rule",
+      "bias": "SHORT",
+      "confidence": 0.52,
+      "vetted": false,
+      "reason": "置信度 0.52 < 0.55",
+      "rationale": "规则引擎兜底",
+      "market_state": null,
+      "entry_low": null,
+      "entry_high": null,
+      "invalidation": null,
+      "max_hold_hours": null,
+      "risk_flags": [],
+      "action": "skip"
     }
   ],
-  "testnet_usdt": 4085.43,
+  "testnet_usdt": 4304.92,
   "news_lines": 3,
   "global_risk": "mixed",
   "xm": {
-    "nq": 27881.0,
-    "nq_chg": -1.05,
+    "nq": 27884.25,
+    "nq_chg": -1.04,
     "tnx": 5.01,
     "tnx_chg": 0.62,
-    "dxy": 106.044,
-    "dxy_chg": -0.11,
+    "dxy": 106.059,
+    "dxy_chg": -0.1,
     "mstr_chg": -1.39,
     "nvda_chg": 2.66,
     "coin_chg": 4.26,
-    "btc_chg": 0.295,
-    "ethbtc_chg": -1.759,
-    "solbtc_chg": -1.049
+    "btc_chg": 0.11,
+    "ethbtc_chg": -2.059,
+    "solbtc_chg": -1.421
   },
   "phase": "欧洲上午·复盘隔夜/亚洲盘，形成初步假设，不急于交易"
 }
