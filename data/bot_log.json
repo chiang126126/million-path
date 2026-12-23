@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-23T20:07:01Z",
+  "ts": "2026-12-23T21:07:01Z",
   "mode": "testnet",
   "equity": 397.23,
   "day_pnl_pct": 0.0,
@@ -42,18 +42,18 @@
   "news_lines": 3,
   "global_risk": "risk-on",
   "xm": {
-    "nq": 28045.75,
-    "nq_chg": 0.83,
+    "nq": 28152.5,
+    "nq_chg": 1.22,
     "tnx": 5.03,
-    "tnx_chg": 0.38,
-    "dxy": 106.364,
-    "dxy_chg": 0.24,
-    "mstr_chg": 5.46,
-    "nvda_chg": -1.23,
-    "coin_chg": 0.95,
-    "btc_chg": 3.535,
-    "ethbtc_chg": -1.106,
-    "solbtc_chg": -1.191
+    "tnx_chg": 0.34,
+    "dxy": 106.336,
+    "dxy_chg": 0.21,
+    "mstr_chg": 5.92,
+    "nvda_chg": -0.45,
+    "coin_chg": 1.45,
+    "btc_chg": -0.658,
+    "ethbtc_chg": -0.124,
+    "solbtc_chg": -1.048
   },
-  "phase": "美股盘中·只做确认不追第一波，警惕开盘噪音与插针"
+  "phase": "美股盘后/亚洲时段·关注加密独立行情与夜间异动"
 }
