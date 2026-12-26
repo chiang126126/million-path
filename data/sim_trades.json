@@ -426,5 +426,24 @@
   "opened_at": "2026-12-17T01:00:00Z",
   "closed_at": "2026-12-17T02:00:00Z",
   "equity_after": 944.51
+ },
+ {
+  "symbol": "ETHUSDT",
+  "side": "LONG",
+  "tag": "震荡·探昨低承接多",
+  "entry": 1562.95,
+  "exit": 1553.4,
+  "qty": 1.48337,
+  "notional": 2318.43,
+  "risk": 14.17,
+  "pnl": -16.4775,
+  "r": -1.16,
+  "fee_total": 2.3113,
+  "mfe_pct": 0.0,
+  "exit_reason": "STOP",
+  "hold_hours": 1.0,
+  "opened_at": "2026-12-26T04:00:00Z",
+  "closed_at": "2026-12-26T05:00:00Z",
+  "equity_after": 928.03
  }
 ]
