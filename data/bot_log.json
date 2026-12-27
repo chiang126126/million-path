@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-27T19:07:01Z",
+  "ts": "2026-12-27T20:07:01Z",
   "mode": "testnet",
   "equity": 397.23,
   "day_pnl_pct": 0.0,
@@ -25,9 +25,9 @@
       "symbol": "ETHUSDT",
       "source": "rule",
       "bias": "LONG",
-      "confidence": 0.53,
+      "confidence": 0.52,
       "vetted": false,
-      "reason": "置信度 0.53 < 0.55",
+      "reason": "置信度 0.52 < 0.55",
       "rationale": "规则引擎兜底",
       "market_state": null,
       "entry_low": null,
@@ -51,9 +51,9 @@
     "mstr_chg": 7.14,
     "nvda_chg": 5.11,
     "coin_chg": 4.78,
-    "btc_chg": 1.567,
-    "ethbtc_chg": 0.596,
-    "solbtc_chg": 0.164
+    "btc_chg": 1.25,
+    "ethbtc_chg": 0.376,
+    "solbtc_chg": -0.131
   },
   "phase": "美股盘中·只做确认不追第一波，警惕开盘噪音与插针"
 }
