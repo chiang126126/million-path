@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-27T21:07:03Z",
+  "ts": "2026-12-27T22:07:01Z",
   "mode": "testnet",
   "equity": 397.23,
   "day_pnl_pct": 0.0,
@@ -51,9 +51,9 @@
     "mstr_chg": 7.14,
     "nvda_chg": 5.11,
     "coin_chg": 4.78,
-    "btc_chg": 0.812,
-    "ethbtc_chg": 0.031,
-    "solbtc_chg": -0.435
+    "btc_chg": 0.756,
+    "ethbtc_chg": -0.125,
+    "solbtc_chg": -0.304
   },
   "phase": "美股盘后/亚洲时段·关注加密独立行情与夜间异动"
 }
