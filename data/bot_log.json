@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-28T16:07:02Z",
+  "ts": "2026-12-28T17:07:01Z",
   "mode": "testnet",
   "equity": 397.23,
   "day_pnl_pct": 0.0,
@@ -8,10 +8,10 @@
     {
       "symbol": "BTCUSDT",
       "source": "rule",
-      "bias": "SHORT",
-      "confidence": 0.52,
+      "bias": "FLAT",
+      "confidence": 0.3,
       "vetted": false,
-      "reason": "置信度 0.52 < 0.55",
+      "reason": "决策为 FLAT/观望",
       "rationale": "规则引擎兜底",
       "market_state": null,
       "entry_low": null,
@@ -42,18 +42,18 @@
   "news_lines": 3,
   "global_risk": "risk-off",
   "xm": {
-    "nq": 28011.25,
-    "nq_chg": -0.92,
-    "tnx": 5.02,
-    "tnx_chg": -0.08,
-    "dxy": 106.406,
-    "dxy_chg": 0.32,
-    "mstr_chg": 2.18,
-    "nvda_chg": -0.84,
-    "coin_chg": -0.75,
-    "btc_chg": -2.992,
-    "ethbtc_chg": -0.781,
-    "solbtc_chg": -0.37
+    "nq": 28082.5,
+    "nq_chg": -0.67,
+    "tnx": 5.03,
+    "tnx_chg": 0.12,
+    "dxy": 106.433,
+    "dxy_chg": 0.35,
+    "mstr_chg": 2.36,
+    "nvda_chg": -0.21,
+    "coin_chg": -0.65,
+    "btc_chg": -2.721,
+    "ethbtc_chg": -0.407,
+    "solbtc_chg": 0.14
   },
   "phase": "美股盘中·只做确认不追第一波，警惕开盘噪音与插针"
 }
