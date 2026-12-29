@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-29T09:07:01Z",
+  "ts": "2026-12-29T10:07:01Z",
   "mode": "testnet",
   "equity": 397.23,
   "day_pnl_pct": 0.0,
@@ -42,18 +42,18 @@
   "news_lines": 3,
   "global_risk": "unknown",
   "xm": {
-    "nq": 28212.5,
-    "nq_chg": 0.1,
+    "nq": 28119.5,
+    "nq_chg": -0.23,
     "tnx": 5.04,
     "tnx_chg": 0.16,
-    "dxy": 106.356,
-    "dxy_chg": -0.04,
+    "dxy": 106.415,
+    "dxy_chg": 0.01,
     "mstr_chg": 3.57,
     "nvda_chg": 0.74,
     "coin_chg": -0.15,
-    "btc_chg": 1.123,
-    "ethbtc_chg": 0.754,
-    "solbtc_chg": 1.052
+    "btc_chg": 0.767,
+    "ethbtc_chg": 0.692,
+    "solbtc_chg": 1.077
   },
   "phase": "欧洲上午·复盘隔夜/亚洲盘，形成初步假设，不急于交易"
 }
