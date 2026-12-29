@@ -3,7 +3,7 @@
   "BTCUSDT": {
    "equity": 871.9935852886902,
    "peak": 1000.0,
-   "last_t": 1798567200000,
+   "last_t": 1798570800000,
    "day": "2026-12-29",
    "day_start": 871.9935852886902,
    "entries_today": 0,
@@ -11,35 +11,53 @@
    "cooldown_until": 1797652800000,
    "halted": false,
    "signal": {
-    "at": "2026-12-29T19:00:00Z",
+    "at": "2026-12-29T20:00:00Z",
     "text": "⏳ 趋势↓待反抽：等价格反抽30h线受阻(不追第一波)",
     "regime": "trend_down",
-    "dev": -1.81
+    "dev": -2.05
    },
    "last_exit_t": 1797606000000,
    "pos": null
   },
   "ETHUSDT": {
-   "equity": 928.0335261398345,
+   "equity": 926.8368111398345,
    "peak": 1000.0,
-   "last_t": 1798567200000,
+   "last_t": 1798570800000,
    "day": "2026-12-29",
    "day_start": 928.0335261398345,
-   "entries_today": 0,
+   "entries_today": 1,
    "consec_stops": 0,
    "cooldown_until": 1798304400000,
    "halted": false,
    "signal": {
-    "at": "2026-12-29T19:00:00Z",
-    "text": "⏳ 震荡·区间中部无边缘信号(昨高1584/昨低1522内等待)",
+    "at": "2026-12-29T20:00:00Z",
+    "text": "🟢 买入开多 @1531.26｜震荡·探昨低承接多｜止损0.58% 目标1.8R",
     "regime": "range",
-    "dev": 1.66
+    "dev": 1.49
    },
    "last_exit_t": 1798257600000,
-   "pos": null
+   "pos": {
+    "symbol": "ETHUSDT",
+    "side": "LONG",
+    "entry": 1531.26,
+    "qty": 1.563047708522065,
+    "notional": 2393.43,
+    "risk": 13.92,
+    "stop": 1522.35,
+    "target": 1547.29,
+    "stop_pct": 0.005816125282447138,
+    "rr": 1.8,
+    "max_hold": 24,
+    "stop_kind": "STOP",
+    "tag": "震荡·探昨低承接多",
+    "opened_t": 1798574400000,
+    "opened_at": "2026-12-29T20:00:00Z",
+    "fee_in": 1.1967,
+    "mfe_price": 1531.26
+   }
   }
  },
  "started_at": "2026-08-19T18:07:18Z",
- "updated_at": "2026-12-29T19:07:19Z",
+ "updated_at": "2026-12-29T20:07:19Z",
  "guardian_at": "2026-12-02T11:51:02Z"
 }
