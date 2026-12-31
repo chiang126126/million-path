@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-31T14:07:01Z",
+  "ts": "2026-12-31T15:07:01Z",
   "mode": "testnet",
   "equity": 397.23,
   "day_pnl_pct": 0.0,
@@ -9,9 +9,9 @@
       "symbol": "ETHUSDT",
       "source": "rule",
       "bias": "LONG",
-      "confidence": 0.54,
+      "confidence": 0.53,
       "vetted": false,
-      "reason": "置信度 0.54 < 0.55",
+      "reason": "置信度 0.53 < 0.55",
       "rationale": "规则引擎兜底",
       "market_state": null,
       "entry_low": null,
@@ -22,22 +22,22 @@
       "action": "skip"
     }
   ],
-  "testnet_usdt": 4044.78,
+  "testnet_usdt": 4044.82,
   "news_lines": 3,
   "global_risk": "risk-off",
   "xm": {
-    "nq": 27601.5,
-    "nq_chg": -0.78,
-    "tnx": 5.14,
-    "tnx_chg": 1.62,
-    "dxy": 107.16,
-    "dxy_chg": 0.15,
-    "mstr_chg": -1.86,
-    "nvda_chg": -3.65,
-    "coin_chg": -4.87,
-    "btc_chg": 4.386,
-    "ethbtc_chg": -0.432,
-    "solbtc_chg": -0.622
+    "nq": 27700.75,
+    "nq_chg": -0.43,
+    "tnx": 5.17,
+    "tnx_chg": 2.35,
+    "dxy": 107.18,
+    "dxy_chg": 0.17,
+    "mstr_chg": 6.83,
+    "nvda_chg": -2.79,
+    "coin_chg": 0.92,
+    "btc_chg": 3.141,
+    "ethbtc_chg": -0.093,
+    "solbtc_chg": -1.617
   },
-  "phase": "美股盘前·观察期指/美债/美元/MSTR盘前，按三套情景准备预案"
+  "phase": "美股盘中·只做确认不追第一波，警惕开盘噪音与插针"
 }
