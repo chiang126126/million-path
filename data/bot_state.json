@@ -39,9 +39,11 @@
         "solbtc_chg": -2.9,
         "oi_chg_pct": 3.48,
         "market_state": null
-      }
+      },
+      "mfe_price": 51083.93,
+      "managed_t": 1798718400000
     }
   ],
-  "updated_at": "2026-12-31T12:07:17Z",
+  "updated_at": "2026-12-31T13:07:13Z",
   "guardian_at": "2026-12-21T20:13:25Z"
 }
