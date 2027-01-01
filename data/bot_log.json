@@ -1,5 +1,5 @@
 {
-  "ts": "2027-01-01T12:07:01Z",
+  "ts": "2027-01-01T13:07:00Z",
   "mode": "testnet",
   "equity": 393.01,
   "day_pnl_pct": 0.0,
@@ -51,9 +51,9 @@
     "mstr_chg": 2.38,
     "nvda_chg": -3.75,
     "coin_chg": -2.01,
-    "btc_chg": -2.905,
-    "ethbtc_chg": 1.493,
-    "solbtc_chg": 1.961
+    "btc_chg": -3.0,
+    "ethbtc_chg": 1.836,
+    "solbtc_chg": 0.481
   },
-  "phase": "欧洲上午·复盘隔夜/亚洲盘，形成初步假设，不急于交易"
+  "phase": "美股盘前·观察期指/美债/美元/MSTR盘前，按三套情景准备预案"
 }
