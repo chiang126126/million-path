@@ -1,17 +1,17 @@
 {
-  "ts": "2027-01-02T15:07:01Z",
+  "ts": "2027-01-02T16:07:01Z",
   "mode": "testnet",
-  "equity": 393.01,
-  "day_pnl_pct": 0.0,
-  "total_dd_pct": 3.23,
+  "equity": 391.33,
+  "day_pnl_pct": -0.43,
+  "total_dd_pct": 3.64,
   "items": [
     {
       "symbol": "BTCUSDT",
       "source": "rule",
       "bias": "SHORT",
-      "confidence": 0.55,
-      "vetted": true,
-      "reason": "通过风控",
+      "confidence": 0.53,
+      "vetted": false,
+      "reason": "置信度 0.53 < 0.55",
       "rationale": "规则引擎兜底",
       "market_state": null,
       "entry_low": null,
@@ -19,8 +19,7 @@
       "invalidation": null,
       "max_hold_hours": null,
       "risk_flags": [],
-      "action": "OPEN SHORT",
-      "price": 46700.48
+      "action": "skip"
     },
     {
       "symbol": "ETHUSDT",
@@ -39,7 +38,7 @@
       "action": "skip"
     }
   ],
-  "testnet_usdt": 4300.84,
+  "testnet_usdt": 4299.44,
   "news_lines": 3,
   "global_risk": "risk-off",
   "xm": {
@@ -52,9 +51,9 @@
     "mstr_chg": 2.38,
     "nvda_chg": -3.75,
     "coin_chg": -2.01,
-    "btc_chg": -4.742,
-    "ethbtc_chg": -1.886,
-    "solbtc_chg": -0.948
+    "btc_chg": -4.219,
+    "ethbtc_chg": -3.125,
+    "solbtc_chg": -1.529
   },
   "phase": "美股盘中·只做确认不追第一波，警惕开盘噪音与插针"
 }
