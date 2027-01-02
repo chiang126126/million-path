@@ -5,7 +5,43 @@
   "day": "2027-01-02",
   "day_start_equity": 393.00566852400004,
   "peak_equity": 406.1230685240001,
-  "positions": [],
-  "updated_at": "2027-01-02T14:07:14Z",
+  "positions": [
+    {
+      "symbol": "BTCUSDT",
+      "side": "SHORT",
+      "entry": 46700.48,
+      "stop": 47400.99,
+      "target": 45439.57,
+      "qty": 0.0056,
+      "notional": 262.0,
+      "risk_usdt": 3.93,
+      "fee_in": 0.131,
+      "confidence": 0.55,
+      "opened_at": "2027-01-02T15:07:13Z",
+      "opened_kline_t": 1798902000000,
+      "stop_kind": "INIT",
+      "snapshot": {
+        "dev_pct": -2.42,
+        "rsi14": 34.6,
+        "atr_pct": 0.6,
+        "funding_pct": 0.0016,
+        "fng": 12,
+        "fng_label": "Extreme Fear",
+        "regime": "risk-off",
+        "daily_dev_pct": -1.06,
+        "source": "rule",
+        "confidence": 0.55,
+        "global_risk": "risk-off",
+        "nq_chg": -1.25,
+        "dxy_chg": 0.42,
+        "mstr_chg": 2.38,
+        "ethbtc_chg": -1.89,
+        "solbtc_chg": -0.95,
+        "oi_chg_pct": 1.98,
+        "market_state": null
+      }
+    }
+  ],
+  "updated_at": "2027-01-02T15:07:18Z",
   "guardian_at": "2026-12-31T15:39:03Z"
 }

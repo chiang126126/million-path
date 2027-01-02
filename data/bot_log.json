@@ -1,5 +1,5 @@
 {
-  "ts": "2027-01-02T14:07:01Z",
+  "ts": "2027-01-02T15:07:01Z",
   "mode": "testnet",
   "equity": 393.01,
   "day_pnl_pct": 0.0,
@@ -9,9 +9,9 @@
       "symbol": "BTCUSDT",
       "source": "rule",
       "bias": "SHORT",
-      "confidence": 0.54,
-      "vetted": false,
-      "reason": "置信度 0.54 < 0.55",
+      "confidence": 0.55,
+      "vetted": true,
+      "reason": "通过风控",
       "rationale": "规则引擎兜底",
       "market_state": null,
       "entry_low": null,
@@ -19,7 +19,8 @@
       "invalidation": null,
       "max_hold_hours": null,
       "risk_flags": [],
-      "action": "skip"
+      "action": "OPEN SHORT",
+      "price": 46700.48
     },
     {
       "symbol": "ETHUSDT",
@@ -51,9 +52,9 @@
     "mstr_chg": 2.38,
     "nvda_chg": -3.75,
     "coin_chg": -2.01,
-    "btc_chg": -5.274,
-    "ethbtc_chg": -0.794,
-    "solbtc_chg": -0.479
+    "btc_chg": -4.742,
+    "ethbtc_chg": -1.886,
+    "solbtc_chg": -0.948
   },
-  "phase": "美股盘前·观察期指/美债/美元/MSTR盘前，按三套情景准备预案"
+  "phase": "美股盘中·只做确认不追第一波，警惕开盘噪音与插针"
 }
