@@ -3,43 +3,43 @@
   "BTCUSDT": {
    "equity": 871.9935852886902,
    "peak": 1000.0,
-   "last_t": 1798808400000,
-   "day": "2027-01-01",
+   "last_t": 1798884000000,
+   "day": "2027-01-02",
    "day_start": 871.9935852886902,
    "entries_today": 0,
    "consec_stops": 0,
    "cooldown_until": 1797652800000,
    "halted": false,
    "signal": {
-    "at": "2027-01-01T14:00:00Z",
-    "text": "⏳ 震荡·区间中部无边缘信号(昨高51692/昨低48874内等待)",
+    "at": "2027-01-02T11:00:00Z",
+    "text": "⏳ 探昨低但价在30日线下方(漂移向下)——不逆漂移接多",
     "regime": "range",
-    "dev": 3.65
+    "dev": -0.48
    },
    "last_exit_t": 1797606000000,
    "pos": null
   },
   "ETHUSDT": {
-   "equity": 933.8576150541114,
+   "equity": 918.0973785971257,
    "peak": 1000.0,
-   "last_t": 1798808400000,
-   "day": "2027-01-01",
+   "last_t": 1798884000000,
+   "day": "2027-01-02",
    "day_start": 933.8576150541114,
-   "entries_today": 0,
-   "consec_stops": 0,
+   "entries_today": 1,
+   "consec_stops": 1,
    "cooldown_until": 1798304400000,
    "halted": false,
    "signal": {
-    "at": "2027-01-01T14:00:00Z",
-    "text": "⏳ 震荡·区间中部无边缘信号(昨高1660/昨低1577内等待)",
+    "at": "2027-01-02T11:00:00Z",
+    "text": "🚫 今日已进场1次——频率上限",
     "regime": "range",
-    "dev": 8.1
+    "dev": 1.97
    },
-   "last_exit_t": 1798580162808,
+   "last_exit_t": 1798862400000,
    "pos": null
   }
  },
  "started_at": "2026-08-19T18:07:18Z",
- "updated_at": "2027-01-01T14:07:23Z",
+ "updated_at": "2027-01-02T11:07:18Z",
  "guardian_at": "2026-12-29T22:36:02Z"
 }
